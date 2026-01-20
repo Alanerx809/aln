@@ -1,0 +1,21 @@
+> Witaj w grze!
+> Ale najpierw, jak masz na imię?
+var imie=n
+:imie
+@Miło cie poznac, $imie !
+> Level 1
+@Czy jestes gotowy $imie ? (Tak/Nie)
+var odpowiedz=n
+:odpowiedz
+? @odpowiedz == Tak {
+> Lecimy !
+> Ile to 2 + 6 ?
+var odp=n
+var poprawna_odp=0
+<> 2 + 6 --> poprawna_odp
+:odp
+? @odp == poprawna_odp {
+@Brawo, $imie ! Znasz sie na matematyce!
+}
+
+}
